@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+  line-height: 1.5;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px 30px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+header a {
+  color: #222;
+  text-decoration: none;
+}
+
+.logo {
+  font-weight: bold;
+  color: #1f7a4d;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero {
+  color: #fff;
+  background: linear-gradient(160deg, #1f7a4d, #2aa7b8);
+}
+
+.gray {
+  background: #f2f4f3;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 34px;
+  margin-bottom: 40px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #ffb52e;
+  color: #222;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #ffa200;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  max-width: 1000px;
+}
+
+.card {
+  width: 300px;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.price {
+  margin-top: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #1f7a4d;
+}
+
+.routes {
+  list-style: none;
+  width: 100%;
+  max-width: 600px;
+  text-align: left;
+}
+
+.routes li {
+  display: flex;
+  flex-direction: column;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-left: 5px solid #1f7a4d;
+  background: #f2f4f3;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 350px;
+}
+
+input, select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #222;
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 10px 15px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+}
