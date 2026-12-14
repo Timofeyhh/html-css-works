@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Велопрокат «Два колеса»</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#top">Два колеса</a>
+    <nav>
+      <a href="#about">О нас</a>
+      <a href="#bikes">Велосипеды</a>
+      <a href="#routes">Маршруты</a>
+      <a href="#order">Заявка</a>
+    </nav>
+  </header>
+
+  <section class="screen hero" id="top">
+    <h1>Прокат велосипедов в городе</h1>
+    <p>Берите на час или на весь день и катайтесь где удобно.</p>
+    <a class="btn" href="#order">Забронировать</a>
+  </section>
+
+  <section class="screen" id="about">
+    <h2>Почему мы</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Исправная техника</h3>
+        <p>Перед выдачей проверяем тормоза, цепь и давление в шинах.</p>
+      </div>
+      <div class="card">
+        <h3>Шлем в комплекте</h3>
+        <p>Шлем и замок выдаём вместе с велосипедом бесплатно.</p>
+      </div>
+      <div class="card">
+        <h3>Без залога</h3>
+        <p>Для аренды нужен только паспорт или студенческий.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen gray" id="bikes">
+    <h2>Велосипеды и цены</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Городской</h3>
+        <p>Удобная посадка и корзина спереди.</p>
+        <p class="price">200 ₽ / час</p>
+      </div>
+      <div class="card">
+        <h3>Горный</h3>
+        <p>Широкие шины и 21 скорость для парка и грунтовки.</p>
+        <p class="price">300 ₽ / час</p>
+      </div>
+      <div class="card">
+        <h3>Детский</h3>
+        <p>Для детей от 6 до 12 лет.</p>
+        <p class="price">150 ₽ / час</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="routes">
+    <h2>Куда поехать</h2>
+    <ul class="routes">
+      <li><b>Набережная</b><span>6 км, ровный асфальт, около 40 минут</span></li>
+      <li><b>Центральный парк</b><span>4 км, подойдёт для прогулки с детьми</span></li>
+      <li><b>Старый город</b><span>9 км, мимо главных достопримечательностей</span></li>
+      <li><b>Лесная тропа</b><span>15 км, лучше брать горный велосипед</span></li>
+    </ul>
+  </section>
+
+  <section class="screen gray" id="order">
+    <h2>Оставить заявку</h2>
+    <form>
+      <input type="text" placeholder="Ваше имя" required>
+      <input type="tel" placeholder="Телефон" required>
+      <select>
+        <option>Городской</option>
+        <option>Горный</option>
+        <option>Детский</option>
+      </select>
+      <button class="btn" type="submit">Отправить</button>
+    </form>
+  </section>
+
+  <footer>Учебный проект, 2026</footer>
+</body>
+</html>
